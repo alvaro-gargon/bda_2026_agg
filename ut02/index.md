@@ -3,4 +3,6 @@
 
 [practica 0202](./pr0202/pr0202.md)
 
+[practica 0204](./pr0204/pr0204.ipynb)
+
 [Volver](../index.md)
